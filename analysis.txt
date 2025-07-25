@@ -13,3 +13,17 @@ Do you prefer a static display or animations/transitions (like fading digits)?
 
 Will it support multiple languages or numeral systems?
 
+3. ⚙️ Features & Functionality
+Basic timekeeping or additional features like:
+
+Alarm clock?
+
+Countdown timer?
+
+Stopwatch?
+
+Sync with internet time servers?
+
+Smart features: voice control, Bluetooth, WiFi, etc.?
+
+Battery backup or solar-powered?
